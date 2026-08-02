@@ -9,6 +9,9 @@ jobs:
   verify:
     runs-on: ubuntu-latest
 
+    env:
+      NEXT_PUBLIC_APP_URL: http://localhost:3000
+
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
