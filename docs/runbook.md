@@ -50,3 +50,10 @@ pnpm install
 
 Restore deployment secrets through the hosting provider rather than from a
 local backup.
+
+## Application Shell
+
+The application sidebar can be toggled with:
+
+- macOS: `Command+B`
+- Windows/Linux: `Control+B`
